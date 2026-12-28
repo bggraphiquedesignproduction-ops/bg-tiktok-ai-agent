@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BG TIKTOK AI AGENT</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#0b1020;
+ color:white;
+ padding:20px;
+}
+header{
+ background:#171f38;
+ padding:22px;
+ border-radius:16px;
+ text-align:center;
+}
+h1{color:#8b9cff;font-size:24px}
+.card{
+ background:#171f38;
+ padding:18px;
+ border-radius:14px;
+ margin-top:18px;
+}
+button{
+ background:#6558ff;
+ color:white;
+ border:0;
+ padding:14px;
+ border-radius:9px;
+ width:100%;
+ font-weight:bold;
+ font-size:16px;
+}
+.result{
+ background:#242e49;
+ padding:14px;
+ margin-top:12px;
+ border-radius:10px;
+ line-height:1.6;
+}
+small{color:#aab4d0}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🤖 BG TIKTOK AI AGENT</h1>
+<p>Roblox Story Automation</p>
+<small>@bilgaiplug27</small>
+</header>
+
+<div class="card">
+<h2>📊 Tableau de bord</h2>
+<h3>3 vidéos par jour</h3>
+<p>Contenu : Roblox / Histoires en série</p>
+<p>Statut : Préparation du système</p>
+</div>
+
+<div class="card">
+<h2>🎬 Générateur d'histoires</h2>
+<p>Kreye 3 ide epizòd Roblox pou jounen an.</p>
+<button onclick="generateStories()">
+GENERATE 3 STORIES
+</button>
+<div id="stories"></div>
+</div>
+
+<div class="card">
+<h2>📅 Programmation</h2>
+<p>Premye videyo : 09:00</p>
+<p>Dezyèm videyo : 13:00</p>
+<p>Twazyèm videyo : 18:00</p>
+<small>Orè sa yo se pwopozisyon, yo poko konekte ak TikTok.</small>
+</div>
+
+<script>
+function generateStories(){
+ const ideas=[
+  "Yon jèn gason rive nan yon nouvo vil Roblox. Li dekouvri yon sekrè pèsonn pa konnen.",
+  "De zanmi Roblox jwenn yon kay abandone. Yon bagay etranj kòmanse rive.",
+  "Yon elèv Roblox resevwa yon mesaj misterye ki chanje lavi li.",
+  "Yon fanmi demenaje nan yon vil kote tout moun kache yon sekrè.",
+  "Yon jèn fi disparèt nan vil la. Zanmi li yo kòmanse yon ankèt."
+ ];
+
+ const box=document.getElementById("stories");
+ box.innerHTML="";
+
+ for(let i=0;i<3;i++){
+  const idea=ideas[Math.floor(Math.random()*ideas.length)];
+  box.innerHTML+=`
+  <div class="result">
+  <strong>EPIZÒD ${i+1}</strong><br>
+  ${idea}
+  </div>`;
+ }
+}
+</script>
+
+</body>
+</html>
